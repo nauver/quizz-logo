@@ -1,0 +1,89 @@
+:root{
+  --cor-blue:#004494;
+  --cor-yellow:#FFED00;
+  --white:#FFFFFF;
+  --good:#2E7D32;
+  --bad:#C62828;
+  --shadow: 0 12px 30px rgba(0,0,0,.18);
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--cor-blue);}
+.header{display:flex;align-items:center;justify-content:space-between;padding:18px 26px;background:var(--cor-blue);color:#fff;gap:22px;}
+.header-left{display:flex;align-items:center;gap:26px;min-width:0}
+.logo{height:120px;width:auto;flex:0 0 auto}
+.title-wrap{display:flex;flex-direction:column;gap:6px;min-width:0}
+.kicker{font-size:34px;font-weight:800;line-height:1.1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.subtitle{font-size:18px;opacity:.9}
+.lang-switch{display:flex;gap:10px}
+.lang-btn{background:var(--white);color:var(--cor-blue);border:0;border-radius:12px;padding:14px 18px;font-size:18px;font-weight:800;min-width:70px}
+.lang-btn.active{outline:4px solid var(--cor-yellow)}
+.stage{height:calc(100vh - 156px);display:flex;align-items:center;justify-content:center;padding:18px}
+.card{width:min(1200px,94vw);max-height:calc(100vh - 200px);background:var(--white);border:8px solid var(--cor-yellow);border-radius:24px;box-shadow:var(--shadow);padding:34px 34px 28px;display:flex;flex-direction:column;gap:18px;}
+.toprow{display:flex;align-items:center;justify-content:space-between;gap:18px}
+.pill{background:rgba(0,68,148,.08);color:var(--cor-blue);padding:10px 14px;border-radius:999px;font-weight:800;font-size:18px}
+.timer{display:flex;align-items:center;gap:12px;min-width:260px}
+.bar{flex:1;height:14px;background:rgba(0,68,148,.12);border-radius:999px;overflow:hidden}
+.bar>span{display:block;height:100%;width:100%;background:var(--cor-yellow)}
+.timeleft{font-weight:900;color:var(--cor-blue);font-size:20px;min-width:68px;text-align:right}
+.question{font-size:34px;font-weight:900;color:var(--cor-blue);line-height:1.15;margin:0}
+.answers{display:grid;grid-template-columns:1fr 1fr;gap:14px;overflow:auto;padding-right:4px}
+.answer-btn{background:var(--white);color:var(--cor-blue);border:2px solid rgba(0,68,148,.25);border-radius:16px;padding:18px 18px;font-size:22px;font-weight:800;text-align:left;min-height:70px;display:flex;align-items:center;justify-content:flex-start}
+.answer-btn:active{transform:scale(.99)}
+.answer-btn.correct{background:var(--good);color:#fff;border-color:var(--good)}
+.answer-btn.wrong{background:var(--bad);color:#fff;border-color:var(--bad)}
+.answer-btn.reveal{animation:pulse .9s ease-in-out 0s 2}
+@keyframes pulse{0%{transform:scale(1)}50%{transform:scale(1.02)}100%{transform:scale(1)}}
+.footerrow{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.primary{background:var(--white);color:var(--cor-blue);border:0;border-radius:16px;padding:18px 24px;font-size:22px;font-weight:900}
+.primary.outline{border:3px solid var(--cor-blue)}
+.center{text-align:center}
+.big{font-size:44px;font-weight:1000;color:var(--cor-blue);margin:0}
+.lead{font-size:24px;color:var(--cor-blue);margin:0}
+.small{font-size:18px;color:rgba(0,68,148,.85)}
+
+/* Responsive */
+@media (max-width: 980px){
+  .answers{grid-template-columns:1fr}
+  .question{font-size:30px}
+  .logo{height:96px}
+  .kicker{font-size:30px}
+}
+@media (max-height: 760px){
+  .card{padding:26px}
+  .question{font-size:28px}
+  .answer-btn{font-size:20px;padding:16px}
+  .stage{height:calc(100vh - 140px)}
+}
+
+/* End-of-game learning panel */
+
+.review{margin-top:10px}
+.review-title{margin:6px 0 10px;font-size:20px;color:var(--cor-blue);font-weight:900}
+.review-item{border:2px solid rgba(0,68,148,.15);border-radius:16px;padding:14px 14px;margin:10px 0}
+.review-head{display:flex;gap:12px;align-items:flex-start}
+.badge{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:999px;font-weight:1000;flex:0 0 auto}
+.badge.good{background:var(--good);color:#fff}
+.badge.bad{background:var(--bad);color:#fff}
+.review-q{font-size:18px;font-weight:900;color:var(--cor-blue);line-height:1.25}
+.review-body{margin-left:46px;margin-top:6px;display:flex;flex-direction:column;gap:6px}
+.review-line{font-size:16px;color:rgba(0,68,148,.95)}
+.review-key{font-weight:900;color:var(--cor-blue)}
+.review-expl{margin-top:4px;font-size:16px;color:rgba(0,68,148,.9)}
+.review{max-height:36vh;overflow:auto;padding-right:4px}
+
+/* Logo CoR – bas droit (nouveau, sans impact sur l'existant) */
+.logo-cor-bottom{
+  position: fixed;
+  bottom: 18px;
+  right: 18px;
+  height: 90px;
+  width: auto;
+  z-index: 999;
+  pointer-events: none;
+}
+
+/* Suppression visuelle du logo existant en haut à gauche */
+.header-left .logo{
+  display: none;
+}
+``

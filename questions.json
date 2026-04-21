@@ -1,0 +1,552 @@
+{
+  "version": "1.0",
+  "languages": [
+    "en",
+    "fr",
+    "nl"
+  ],
+  "items": [
+    {
+      "id": 1,
+      "type": "region",
+      "prompt": {
+        "en": "What is the name of the region in Sweden where you might encounter the northern lights or Santa Claus?",
+        "fr": "Quel est le nom de la région en Suède où l’on peut observer les aurores boréales ou rencontrer le Père Noël ?",
+        "nl": "Hoe heet de regio in Zweden waar je het noorderlicht of de kerstman kunt tegenkomen?"
+      },
+      "correctAnswers": [
+        "Lapland"
+      ],
+      "explanation": {
+        "en": "Correct answer: Lapland.",
+        "fr": "Bonne réponse : Lapland.",
+        "nl": "Juiste antwoord: Lapland."
+      }
+    },
+    {
+      "id": 2,
+      "type": "region",
+      "prompt": {
+        "en": "Which city in the region of central Hungary is famous for its thermal baths and spas?",
+        "fr": "Quelle ville de la région de la Hongrie centrale est célèbre pour ses bains thermaux et ses spas ?",
+        "nl": "Welke stad in de regio Centraal-Hongarije is beroemd om haar thermale baden en spa's?"
+      },
+      "correctAnswers": [
+        "Budapest"
+      ],
+      "explanation": {
+        "en": "Correct answer: Budapest.",
+        "fr": "Bonne réponse : Budapest.",
+        "nl": "Juiste antwoord: Budapest."
+      }
+    },
+    {
+      "id": 3,
+      "type": "region",
+      "prompt": {
+        "en": "In which region is the city of Verona, famous from Romeo and Juliet, located?",
+        "fr": "Dans quelle région se situe la ville de Vérone, célèbre grâce à Roméo et Juliette ?",
+        "nl": "In welke regio ligt de stad Verona, bekend van Romeo en Julia?"
+      },
+      "correctAnswers": [
+        "Veneto"
+      ],
+      "explanation": {
+        "en": "Correct answer: Veneto.",
+        "fr": "Bonne réponse : Veneto.",
+        "nl": "Juiste antwoord: Veneto."
+      }
+    },
+    {
+      "id": 4,
+      "type": "city",
+      "prompt": {
+        "en": "Which city is known for hosting Oktoberfest?",
+        "fr": "Quelle ville est connue pour accueillir l’Oktoberfest ?",
+        "nl": "Welke stad staat bekend om het Oktoberfest?"
+      },
+      "correctAnswers": [
+        "Munich"
+      ],
+      "explanation": {
+        "en": "Correct answer: Munich.",
+        "fr": "Bonne réponse : Munich.",
+        "nl": "Juiste antwoord: Munich."
+      }
+    },
+    {
+      "id": 5,
+      "type": "region",
+      "prompt": {
+        "en": "Which region of EU produces the most oranges?",
+        "fr": "Quelle région de l’UE produit le plus d’oranges ?",
+        "nl": "Welke regio in de EU produceert de meeste sinaasappels?"
+      },
+      "correctAnswers": [
+        "Valencia region"
+      ],
+      "explanation": {
+        "en": "Correct answer: Valencia region.",
+        "fr": "Bonne réponse : Valencia region.",
+        "nl": "Juiste antwoord: Valencia region."
+      }
+    },
+    {
+      "id": 6,
+      "type": "city",
+      "prompt": {
+        "en": "Which historic city is also famous as King's Landing from Game of Thrones?",
+        "fr": "Quelle ville historique est aussi célèbre comme Port-Réal (King’s Landing) dans Game of Thrones ?",
+        "nl": "Welke historische stad is ook bekend als King's Landing uit Game of Thrones?"
+      },
+      "correctAnswers": [
+        "Dubrovnik"
+      ],
+      "explanation": {
+        "en": "Correct answer: Dubrovnik.",
+        "fr": "Bonne réponse : Dubrovnik.",
+        "nl": "Juiste antwoord: Dubrovnik."
+      }
+    },
+    {
+      "id": 7,
+      "type": "city",
+      "prompt": {
+        "en": "In which city was Wolfgang Amadeus Mozart born?",
+        "fr": "Dans quelle ville Wolfgang Amadeus Mozart est-il né ?",
+        "nl": "In welke stad is Wolfgang Amadeus Mozart geboren?"
+      },
+      "correctAnswers": [
+        "Salzburg"
+      ],
+      "explanation": {
+        "en": "Correct answer: Salzburg.",
+        "fr": "Bonne réponse : Salzburg.",
+        "nl": "Juiste antwoord: Salzburg."
+      }
+    },
+    {
+      "id": 8,
+      "type": "city",
+      "prompt": {
+        "en": "The Wieliczka Salt mines are located next to which city?",
+        "fr": "Les mines de sel de Wieliczka se trouvent près de quelle ville ?",
+        "nl": "Bij welke stad liggen de zoutmijnen van Wieliczka?"
+      },
+      "correctAnswers": [
+        "Krakow"
+      ],
+      "explanation": {
+        "en": "Correct answer: Krakow.",
+        "fr": "Bonne réponse : Krakow.",
+        "nl": "Juiste antwoord: Krakow."
+      }
+    },
+    {
+      "id": 9,
+      "type": "region",
+      "prompt": {
+        "en": "Which region in Portugal is often referred to as the \"Hawaii of Europe\"?",
+        "fr": "Quelle région du Portugal est souvent surnommée le « Hawaï de l’Europe » ?",
+        "nl": "Welke regio in Portugal wordt vaak het 'Hawaï van Europa' genoemd?"
+      },
+      "correctAnswers": [
+        "The Azores"
+      ],
+      "explanation": {
+        "en": "Correct answer: The Azores.",
+        "fr": "Bonne réponse : The Azores.",
+        "nl": "Juiste antwoord: The Azores."
+      }
+    },
+    {
+      "id": 10,
+      "type": "city",
+      "prompt": {
+        "en": "Which city is the seat of the Court of Justice of the European Union?",
+        "fr": "Quelle ville accueille le siège de la Cour de justice de l’Union européenne ?",
+        "nl": "Welke stad is de zetel van het Hof van Justitie van de Europese Unie?"
+      },
+      "correctAnswers": [
+        "Luxembourg City"
+      ],
+      "explanation": {
+        "en": "Correct answer: Luxembourg City.",
+        "fr": "Bonne réponse : Luxembourg City.",
+        "nl": "Juiste antwoord: Luxembourg City."
+      }
+    },
+    {
+      "id": 11,
+      "type": "region",
+      "prompt": {
+        "en": "Which historic region is commonly associated with vampires in popular culture?",
+        "fr": "Quelle région historique est couramment associée aux vampires dans la culture populaire ?",
+        "nl": "Welke historische regio wordt in de populaire cultuur vaak met vampiers geassocieerd?"
+      },
+      "correctAnswers": [
+        "Transylvania"
+      ],
+      "explanation": {
+        "en": "Correct answer: Transylvania.",
+        "fr": "Bonne réponse : Transylvania.",
+        "nl": "Juiste antwoord: Transylvania."
+      }
+    },
+    {
+      "id": 12,
+      "type": "region",
+      "prompt": {
+        "en": "Which region is known for its tulips' fields?",
+        "fr": "Quelle région est connue pour ses champs de tulipes ?",
+        "nl": "Welke regio staat bekend om haar tulpenvelden?"
+      },
+      "correctAnswers": [
+        "North Holland"
+      ],
+      "explanation": {
+        "en": "Correct answer: North Holland.",
+        "fr": "Bonne réponse : North Holland.",
+        "nl": "Juiste antwoord: North Holland."
+      }
+    },
+    {
+      "id": 13,
+      "type": "region",
+      "prompt": {
+        "en": "Which region is home to the Meteora rock formations and is also known for its production of Feta?",
+        "fr": "Quelle région abrite les formations rocheuses des Météores et est aussi connue pour la production de feta ?",
+        "nl": "Welke regio herbergt de rotsformaties van Meteora en staat ook bekend om de productie van feta?"
+      },
+      "correctAnswers": [
+        "Thessaly"
+      ],
+      "explanation": {
+        "en": "Correct answer: Thessaly.",
+        "fr": "Bonne réponse : Thessaly.",
+        "nl": "Juiste antwoord: Thessaly."
+      }
+    },
+    {
+      "id": 14,
+      "type": "city",
+      "prompt": {
+        "en": "Can you mention one European city of culture in 2024?",
+        "fr": "Peux-tu citer une ville européenne de la culture en 2024 ?",
+        "nl": "Kun je één Europese Culturele Hoofdstad in 2024 noemen?"
+      },
+      "correctAnswers": [
+        "Tartu",
+        "Bad Ischl"
+      ],
+      "explanation": {
+        "en": "Correct answer: Tartu, Bad Ischl.",
+        "fr": "Bonne réponse : Tartu, Bad Ischl.",
+        "nl": "Juiste antwoord: Tartu, Bad Ischl."
+      }
+    },
+    {
+      "id": 15,
+      "type": "percentage",
+      "prompt": {
+        "en": "Approximately what percentage of European legislation affects local and regional levels?",
+        "fr": "Environ quel pourcentage de la législation européenne a un impact sur les niveaux local et régional ?",
+        "nl": "Ongeveer welk percentage van de Europese wetgeving heeft invloed op het lokale en regionale niveau?"
+      },
+      "correctAnswers": [
+        "0.7"
+      ],
+      "explanation": {
+        "en": "Correct answer: 0.7.",
+        "fr": "Bonne réponse : 0.7.",
+        "nl": "Juiste antwoord: 0.7."
+      }
+    },
+    {
+      "id": 16,
+      "type": "city",
+      "prompt": {
+        "en": "Which Slovenian city is famous for its wine-making tradition and is also home to the oldest grapevine in the world?",
+        "fr": "Quelle ville slovène est célèbre pour sa tradition viticole et abrite aussi la plus vieille vigne du monde ?",
+        "nl": "Welke Sloveense stad is beroemd om haar wijntraditie en huisvest de oudste wijnstok ter wereld?"
+      },
+      "correctAnswers": [
+        "Maribor"
+      ],
+      "explanation": {
+        "en": "Correct answer: Maribor.",
+        "fr": "Bonne réponse : Maribor.",
+        "nl": "Juiste antwoord: Maribor."
+      }
+    },
+    {
+      "id": 17,
+      "type": "region",
+      "prompt": {
+        "en": "In which region of Ireland are the Cliffs of Moher located?",
+        "fr": "Dans quelle région d’Irlande se situent les falaises de Moher ?",
+        "nl": "In welke regio van Ierland liggen de Cliffs of Moher?"
+      },
+      "correctAnswers": [
+        "County Clare"
+      ],
+      "explanation": {
+        "en": "Correct answer: County Clare.",
+        "fr": "Bonne réponse : County Clare.",
+        "nl": "Juiste antwoord: County Clare."
+      }
+    },
+    {
+      "id": 18,
+      "type": "year",
+      "prompt": {
+        "en": "When was the CoR was created?",
+        "fr": "En quelle année le Comité européen des régions (CdR) a-t-il été créé ?",
+        "nl": "In welk jaar is het Europees Comité van de Regio’s (CvdR) opgericht?"
+      },
+      "correctAnswers": [
+        "1994"
+      ],
+      "explanation": {
+        "en": "Correct answer: 1994.",
+        "fr": "Bonne réponse : 1994.",
+        "nl": "Juiste antwoord: 1994."
+      }
+    },
+    {
+      "id": 19,
+      "type": "city",
+      "prompt": {
+        "en": "Which city is the smallest European capital and also the first ever planned city in Europe?",
+        "fr": "Quelle ville est la plus petite capitale d’Europe et aussi la première ville planifiée d’Europe ?",
+        "nl": "Welke stad is de kleinste Europese hoofdstad en ook de eerste geplande stad van Europa?"
+      },
+      "correctAnswers": [
+        "Valletta"
+      ],
+      "explanation": {
+        "en": "Correct answer: Valletta.",
+        "fr": "Bonne réponse : Valletta.",
+        "nl": "Juiste antwoord: Valletta."
+      }
+    },
+    {
+      "id": 20,
+      "type": "city",
+      "prompt": {
+        "en": "In which city can you find the first open air museum?",
+        "fr": "Dans quelle ville peut-on trouver le premier musée en plein air ?",
+        "nl": "In welke stad vind je het eerste openluchtmuseum?"
+      },
+      "correctAnswers": [
+        "Stockholm"
+      ],
+      "explanation": {
+        "en": "Correct answer: Stockholm.",
+        "fr": "Bonne réponse : Stockholm.",
+        "nl": "Juiste antwoord: Stockholm."
+      }
+    },
+    {
+      "id": 21,
+      "type": "city",
+      "prompt": {
+        "en": "The Hill of Crosses is located next to which capital city?",
+        "fr": "La colline des Croix se situe près de quelle capitale ?",
+        "nl": "Bij welke hoofdstad ligt de Kruisheuvel (Hill of Crosses)?"
+      },
+      "correctAnswers": [
+        "Vilnius"
+      ],
+      "explanation": {
+        "en": "Correct answer: Vilnius.",
+        "fr": "Bonne réponse : Vilnius.",
+        "nl": "Juiste antwoord: Vilnius."
+      }
+    },
+    {
+      "id": 22,
+      "type": "city",
+      "prompt": {
+        "en": "In which city is the Latvian Song and Dance Festival held?",
+        "fr": "Dans quelle ville se tient le Festival letton de la chanson et de la danse ?",
+        "nl": "In welke stad wordt het Letse zang- en dansfestival gehouden?"
+      },
+      "correctAnswers": [
+        "Riga"
+      ],
+      "explanation": {
+        "en": "Correct answer: Riga.",
+        "fr": "Bonne réponse : Riga.",
+        "nl": "Juiste antwoord: Riga."
+      }
+    },
+    {
+      "id": 23,
+      "type": "region",
+      "prompt": {
+        "en": "Which region is known for producing the Budweiser beer, known also as Budweiser, Budvar or Czechvar?",
+        "fr": "Quelle région est connue pour produire la bière Budweiser (aussi appelée Budvar ou Czechvar) ?",
+        "nl": "Welke regio staat bekend om de productie van Budweiser-bier (ook Budvar of Czechvar genoemd)?"
+      },
+      "correctAnswers": [
+        "South Bohemian Region"
+      ],
+      "explanation": {
+        "en": "Correct answer: South Bohemian Region.",
+        "fr": "Bonne réponse : South Bohemian Region.",
+        "nl": "Juiste antwoord: South Bohemian Region."
+      }
+    },
+    {
+      "id": 24,
+      "type": "city",
+      "prompt": {
+        "en": "Which Bulgarian city, located on the banks of the Maritsa River, is one of the oldest continuously inhabited cities in Europe?",
+        "fr": "Quelle ville bulgare, située sur les rives de la Maritsa, est l’une des plus anciennes villes d’Europe habitées sans interruption ?",
+        "nl": "Welke Bulgaarse stad, aan de oevers van de Maritsa, is een van de oudste continu bewoonde steden van Europa?"
+      },
+      "correctAnswers": [
+        "Plovdiv"
+      ],
+      "explanation": {
+        "en": "Correct answer: Plovdiv.",
+        "fr": "Bonne réponse : Plovdiv.",
+        "nl": "Juiste antwoord: Plovdiv."
+      }
+    },
+    {
+      "id": 25,
+      "type": "city",
+      "prompt": {
+        "en": "Which city is the only capital in the world which borders two countries at once?",
+        "fr": "Quelle ville est la seule capitale au monde à être frontalière de deux pays en même temps ?",
+        "nl": "Welke stad is de enige hoofdstad ter wereld die tegelijk aan twee landen grenst?"
+      },
+      "correctAnswers": [
+        "Bratislava"
+      ],
+      "explanation": {
+        "en": "Correct answer: Bratislava.",
+        "fr": "Bonne réponse : Bratislava.",
+        "nl": "Juiste antwoord: Bratislava."
+      }
+    },
+    {
+      "id": 26,
+      "type": "city",
+      "prompt": {
+        "en": "Which city in Cyprus, classified as a UNESCO World heritage site, is home to the Tomb of the Kings and Aphrodite's Rock?",
+        "fr": "Quelle ville de Chypre, classée au patrimoine mondial de l’UNESCO, abrite les Tombeaux des Rois et le rocher d’Aphrodite ?",
+        "nl": "Welke stad op Cyprus, UNESCO-werelderfgoed, is de thuisbasis van de Tomb of the Kings en Aphrodite’s Rock?"
+      },
+      "correctAnswers": [
+        "Paphos"
+      ],
+      "explanation": {
+        "en": "Correct answer: Paphos.",
+        "fr": "Bonne réponse : Paphos.",
+        "nl": "Juiste antwoord: Paphos."
+      }
+    },
+    {
+      "id": 27,
+      "type": "city",
+      "prompt": {
+        "en": "Which city is home to the iconic Little Mermaid statue and has also hosted the Eurovision in 2014?",
+        "fr": "Quelle ville abrite la célèbre statue de la Petite Sirène et a aussi accueilli l’Eurovision en 2014 ?",
+        "nl": "Welke stad heeft het iconische beeld van de Kleine Zeemeermin en organiseerde ook het Eurovisiesongfestival in 2014?"
+      },
+      "correctAnswers": [
+        "Copenhagen"
+      ],
+      "explanation": {
+        "en": "Correct answer: Copenhagen.",
+        "fr": "Bonne réponse : Copenhagen.",
+        "nl": "Juiste antwoord: Copenhagen."
+      }
+    },
+    {
+      "id": 28,
+      "type": "region",
+      "prompt": {
+        "en": "Which region of France is known for its sparkly wine?",
+        "fr": "Quelle région de France est connue pour son vin pétillant ?",
+        "nl": "Welke regio in Frankrijk staat bekend om haar mousserende wijn?"
+      },
+      "correctAnswers": [
+        "The Champagne Ardennes region"
+      ],
+      "explanation": {
+        "en": "Correct answer: The Champagne Ardennes region.",
+        "fr": "Bonne réponse : The Champagne Ardennes region.",
+        "nl": "Juiste antwoord: The Champagne Ardennes region."
+      }
+    },
+    {
+      "id": 29,
+      "type": "city",
+      "prompt": {
+        "en": "Which city is the European capital of youth for 2024?",
+        "fr": "Quelle ville est la Capitale européenne de la jeunesse 2024 ?",
+        "nl": "Welke stad is de Europese Jongerenhoofdstad 2024?"
+      },
+      "correctAnswers": [
+        "Ghent"
+      ],
+      "explanation": {
+        "en": "Correct answer: Ghent.",
+        "fr": "Bonne réponse : Ghent.",
+        "nl": "Juiste antwoord: Ghent."
+      }
+    }
+  ],
+  "pools": {
+    "region": [
+      "Lapland",
+      "Budapest",
+      "Veneto",
+      "Valencia region",
+      "The Azores",
+      "Transylvania",
+      "North Holland",
+      "Thessaly",
+      "County Clare",
+      "South Bohemian Region",
+      "The Champagne Ardennes region"
+    ],
+    "city": [
+      "Munich",
+      "Dubrovnik",
+      "Salzburg",
+      "Krakow",
+      "Luxembourg City",
+      "Tartu",
+      "Bad Ischl",
+      "Maribor",
+      "Valletta",
+      "Stockholm",
+      "Vilnius",
+      "Riga",
+      "Plovdiv",
+      "Bratislava",
+      "Paphos",
+      "Copenhagen",
+      "Ghent"
+    ],
+    "percentage": [
+      "0.7",
+      "50%",
+      "60%",
+      "70%",
+      "80%"
+    ],
+    "year": [
+      "1957",
+      "1986",
+      "1992",
+      "1994",
+      "2004"
+    ]
+  }
+}
